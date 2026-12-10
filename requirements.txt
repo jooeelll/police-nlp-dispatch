@@ -1,0 +1,5 @@
+streamlit
+SpeechRecognition
+nltk
+scikit-learn
+pandas
